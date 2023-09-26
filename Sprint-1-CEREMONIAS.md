@@ -21,4 +21,18 @@ Cada día, los miembros del equipo compartieron brevemente sus avances, desafío
 
 Estas reuniones diarias permitieron una comunicación constante y la identificación temprana de posibles obstáculos o bloqueos, lo que contribuyó significativamente al progreso eficiente del proyecto durante esa semana.
 
+## Retrospectiva
 
+28/09: Nos reunimos todos los miembros del equipo para realizar la respectiva ceremonia
+
+La retrospectiva del barco de vela ⛵️
+
+Preguntas abiertas de respuesta
+
+⛵️ ⚓️ Ancla: ¿Qué nos detiene?
+
+🦈🧊 Tiburón/Iceberg: ¿A qué peligros u obstáculos nos enfrentamos?
+
+💨 Tailwind: ¿Qué nos impulsa hacia adelante?
+
+🏝💰 Paraíso: ¿Para qué metas o hitos estamos trabajando?
