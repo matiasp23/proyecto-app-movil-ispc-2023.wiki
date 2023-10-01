@@ -21,11 +21,25 @@ Cada día, los miembros del equipo compartieron brevemente sus avances, desafío
 
 Estas reuniones diarias permitieron una comunicación constante y la identificación temprana de posibles obstáculos o bloqueos, lo que contribuyó significativamente al progreso eficiente del proyecto durante esa semana.
 
-## Sprint Review
+## Sprint Review :shipit:
+
+28/09: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
+
+1. Revisamos la visión del producto
+
+Esto nos permitió conocer el objetivo principal, las soluciones que va a aportar a los clientes y el valor que les va a proporcionar.
+
+2. Sprint Goal y resumen de la evolución del sprint
+
+Hablamos del incremento de producto que se ha trabajado y si se cumplió con el Goal de este Sprint
+
+3. Revisión del release plan
+
+Quedamos de acuerdo en la forma de trabajo y comunicación para futuros Sprints
 
 ## Retrospectiva
 
-28/09: Nos reunimos todos los miembros del equipo para realizar la respectiva ceremonia
+29/09: Nos reunimos todos los miembros del equipo para realizar la respectiva ceremonia
 
 La retrospectiva del barco de vela ⛵️
 
@@ -33,8 +47,16 @@ Preguntas abiertas de respuesta
 
 ⛵️ ⚓️ Ancla: ¿Qué nos detiene?
 
+Identificar y abordar los factores que obstaculizan el progreso.
+
 🦈🧊 Tiburón/Iceberg: ¿A qué peligros u obstáculos nos enfrentamos?
+
+Reconocer los desafíos y riesgos que podrían afectar el proyecto.
 
 💨 Tailwind: ¿Qué nos impulsa hacia adelante?
 
+Reconocer los impulsores y factores positivos que contribuyen al progreso.
+
 🏝💰 Paraíso: ¿Para qué metas o hitos estamos trabajando?
+
+Clarificar y recordar los objetivos y metas a largo plazo del equipo.
