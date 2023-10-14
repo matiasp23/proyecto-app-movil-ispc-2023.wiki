@@ -56,3 +56,15 @@ Durante esta sesión de planificación, el equipo se reunió a través de videoc
 - Se establece una fecha límite para la finalización de las tareas asignadas al 27/10.
 
 Con esta planificación detallada y las responsabilidades claramente asignadas, el equipo está listo para abordar el último sprint del proyecto.
+
+## Daily Scrum :alarm_clock:
+
+Durante la semana del 08 al 27 de octubre, el equipo de desarrollo llevó a cabo reuniones diarias de tipo "Daily Scrum" para mantenerse informado sobre el progreso y sincronizarse. Estas reuniones, que duraron aproximadamente 15 minutos cada una, se llevaron a cabo de manera regular a través de la plataforma de mensajería WhatsApp, tal como se acordó en la reunión de planificación inicial.
+
+Cada día, los miembros del equipo compartieron brevemente sus avances, desafíos y próximas tareas a través de mensajes de texto y/o notas de voz en WhatsApp. Se discutieron las tareas asignadas en el contexto de las Historias de Usuario planteadas y se aseguraron de que todos estuvieran al tanto de los detalles específicos de cada tarea. Además, se mantuvo un enfoque en la revisión de las tecnologías y herramientas a implementar, así como en la organización y priorización de las tareas para cumplir con los plazos establecidos.
+
+Estas reuniones diarias permitieron una comunicación constante y la identificación temprana de posibles obstáculos o bloqueos, lo que contribuyó significativamente al progreso eficiente del proyecto durante esa semana.
+
+## Sprint Review :shipit:
+
+## Sprint Retrospective :interrobang:
