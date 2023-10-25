@@ -68,3 +68,11 @@ Estas reuniones diarias permitieron una comunicación constante y la identificac
 ## Sprint Review :shipit:
 
 ## Sprint Retrospective :interrobang:
+La retrospectiva tres cerditos 🐷
+
+Preguntas abiertas de respuesta
+Casa de paja: ¿Qué hemos construido que solo se mantiene unido, pero que podría volcarse en cualquier momento? 🌱
+
+House of Sticks: ¿Qué hemos construido que es relativamente estable pero que aún tiene margen de mejora? 🪵
+
+House of Stone: ¿Qué hemos construido que sea sólido como una roca? 🪨
