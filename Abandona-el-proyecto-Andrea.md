@@ -1,0 +1,1 @@
+A partir del Sprint 2 del respectivo proyecto, Andrea ... abandona el mismo por motivos personales.
