@@ -1,4 +1,4 @@
-# Sprint 2 (23/10 al 27/10)
+# Sprint 2 (23/10 al 29/10)
 ## Sprint Planning :thought_balloon:
 
 **08/10: Reunión de Planificación del Sprint**
@@ -67,12 +67,49 @@ Estas reuniones diarias permitieron una comunicación constante y la identificac
 
 ## Sprint Review :shipit:
 
+27/10: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
+
+1. Revisamos la visión del producto
+
+Esto nos permitió conocer el objetivo principal, las soluciones que va a aportar a los clientes y el valor que les va a proporcionar.
+
+2. Sprint Goal y resumen de la evolución del sprint
+
+Hablamos del incremento de producto que se ha trabajado y si se cumplió con el Goal de este Sprint
+
+3. Demostración de Funcionalidades Implementadas
+
+Presentamos la demostración en video preparada durante el Sprint, resaltando las funcionalidades clave como el CRUD básico para productos/servicios y clientes/usuarios. Mostramos cómo estas mejoras contribuyen al logro de los objetivos del proyecto.
+
+4. Actualización de la Documentación
+
+Informamos sobre la actualización de la documentación IEEE830, el mantenimiento del tablero Kanban y la Wiki. Destacamos la importancia de mantener la documentación actualizada para futuras referencias y posibles desarrollos del proyecto.
+
+5. Gestión del Código y Repositorio en GitHub
+
+Confirmamos que todo el proyecto está respaldado en GitHub y que el repositorio está actualizado con los últimos cambios. Esta práctica asegura la integridad del código y facilita la colaboración entre los desarrolladores.
+
+6. Evaluación del Proceso y Logros
+
+Comentamos sobre cómo se asignaron y completaron las tareas, destacando cualquier desafío superado y las lecciones aprendidas a lo largo del proyecto. Reflexionamos sobre los logros alcanzados y su impacto en la entrega final del producto.
+
+7. Agradecimientos y Cierre
+
+Expresamos agradecimientos a todos los miembros del equipo por su dedicación y esfuerzo durante el proyecto. Cerramos la Sprint Review reconociendo la culminación del último sprint y la finalización exitosa del proyecto.
+
 ## Sprint Retrospective :interrobang:
 La retrospectiva tres cerditos 🐷
 
 Preguntas abiertas de respuesta
 Casa de paja: ¿Qué hemos construido que solo se mantiene unido, pero que podría volcarse en cualquier momento? 🌱
+* Reflexionamos sobre las áreas del proyecto que podrían necesitar más estabilidad o mejor estructuración. Identificamos elementos frágiles que podrían requerir atención adicional en futuros proyectos.
 
 House of Sticks: ¿Qué hemos construido que es relativamente estable pero que aún tiene margen de mejora? 🪵
+* Discutimos los aspectos del proyecto que son sólidos pero pueden beneficiarse de mejoras incrementales. Identificamos oportunidades para optimizar procesos o implementar soluciones más eficientes.
 
 House of Stone: ¿Qué hemos construido que sea sólido como una roca? 🪨
+* Celebramos los logros y componentes del proyecto que son robustos y exitosos. Destacamos las áreas en las que el equipo ha demostrado excelencia y eficacia, reconociendo los elementos que han resistido las pruebas.
+
+Acciones de Mejora Continua 🚀:
+* Definimos acciones específicas para abordar las áreas de oportunidad identificadas en las casas de Paja y Palos.
+Reforzamos las prácticas exitosas de la Casa de Piedra y consideramos cómo pueden aplicarse en futuros proyectos.
